@@ -1,4 +1,4 @@
-To make sure every rules are supported, and for better privacy because the main [Mozilla Firefox](https://mozilla.org/firefox) is have a lots of unwanted things (such as Hello, Pocket) and able to phone home when using it.
+To make sure every rules are supported, and for better privacy because the main [Mozilla Firefox](https://mozilla.org/firefox) is have a lots of unwanted things (such as Hello, Pocket) and able to phone home while using it.
 
 **For Desktop**
 - [GNU Icecat](https://directory.fsf.org/wiki/IceCat)
