@@ -9,5 +9,5 @@ To make sure every rules are supported, and for better privacy because the main 
 - [GNU IceCatMobile](https://directory.fsf.org/wiki/IceCatMobile)
 - [Pale Moon for Android](http://www.palemoon.org/palemoon-android.shtml)
 
-Not recommended
+**Not recommended**
 - Tor Browser (Suggest to not install any extensions into this browser for more anonymity and privacy)
