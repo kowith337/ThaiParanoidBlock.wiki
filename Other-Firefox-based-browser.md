@@ -8,3 +8,6 @@ To make sure every rules are supported, and for better privacy because the main 
 - [Fennec F-droid](https://f-droid.org/wiki/page/org.mozilla.fennec_fdroid)
 - [GNU IceCatMobile](https://directory.fsf.org/wiki/IceCatMobile)
 - [Pale Moon for Android](http://www.palemoon.org/palemoon-android.shtml)
+
+Not recommended
+- Tor Browser (Suggest to not install any extensions into this browser for more anonymity and privacy)
