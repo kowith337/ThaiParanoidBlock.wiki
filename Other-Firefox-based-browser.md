@@ -1,8 +1,10 @@
 To make sure every rules are supported, and for better privacy because the main [Mozilla Firefox](https://mozilla.org/firefox) is have a lots of unwanted things (such as Hello, Pocket) and able to phone home while using it.
 
 ### For Desktop
+- [CyberFox](https://cyberfox.8pecxstudios.com)
 - [GNU Icecat](https://directory.fsf.org/wiki/IceCat)
 - [Pale Moon](http://www.palemoon.org)
+- [WaterFox](https://www.waterfoxproject.org/)
 
 ### For Mobile (Sorry, Android only.)
 - [Fennec F-droid](https://f-droid.org/wiki/page/org.mozilla.fennec_fdroid)
