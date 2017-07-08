@@ -2,7 +2,7 @@ To make sure every rules are supported, and for better privacy because the main 
 
 ### For Desktop
 - [CyberFox](https://cyberfox.8pecxstudios.com)
-- [GNU Icecat](https://directory.fsf.org/wiki/IceCat)
+- [GNU Icecat](https://directory.fsf.org/wiki/IceCat) _(Only Linux-based)_
 - [Pale Moon](http://www.palemoon.org)
 - [WaterFox](https://www.waterfoxproject.org/)
 
