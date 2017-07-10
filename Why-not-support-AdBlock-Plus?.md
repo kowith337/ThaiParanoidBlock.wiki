@@ -6,4 +6,4 @@
 * uBlock is lighter than AdBlock Plus, and also can install this extension in Gecko-based browser (Only Android platform)
 * AdBlock Plus itself is have **"Allow non-intrusive ads"** that added as default. _(You can disabled it later, but IMO, I don't use this extension anymore.)_
 
-**Note**: meaning of uBlock in here is **[uBlock Origin](@gorhill/ublock)**, the only one pure open-source and cost-free (no paid, no monetize, no donations)
+**Note**: meaning of uBlock in here is **[uBlock Origin](@gorhill/ublock)**, the only one pure open-source (no paid, no monetize, no data mining, ...)
