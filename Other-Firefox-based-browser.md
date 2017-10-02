@@ -7,7 +7,7 @@ To make sure every rules are supported, and for better privacy because the main 
 - [WaterFox](https://www.waterfoxproject.org/)
 
 ### For Mobile (Sorry, Android only.)
-- ~~Fennec F-droid~~ _(See **Note 2**)_
+- ~~[Fennec F-droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid/)~~ _(See **Note 2**)_
 - [GNU IceCatMobile](https://directory.fsf.org/wiki/IceCatMobile)
 - [Pale Moon for Android](http://www.palemoon.org/palemoon-android.shtml)
 
@@ -16,7 +16,7 @@ To make sure every rules are supported, and for better privacy because the main 
 - Some blocking rules will not work, such as wildcard domain like `||*adnow.com`
 - Some hiding rules will not work, such as multiple procedure chaining with `:if`, `:if-not` and `:has`
 
-**Note 2**: Start from version 55.0, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer and then get notifications about data reporting.
+**Note 2**: Start from version 55.0 after step out of archive repo, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer and then get notifications about data reporting.
 
 ### Not recommended
 - Tor Browser **OR** OrFox (Suggest to not install any extensions into this browser for more anonymity and privacy)
