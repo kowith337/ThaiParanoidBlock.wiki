@@ -19,4 +19,4 @@ To make sure every rules are supported, and for better privacy because the main 
 **Note 2**: Start from version 55.0, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer and then get notifications about data reporting.
 
 ### Not recommended
-- Tor Browser (Suggest to not install any extensions into this browser for more anonymity and privacy)
+- Tor Browser **OR** OrFox (Suggest to not install any extensions into this browser for more anonymity and privacy)
