@@ -16,6 +16,7 @@ To make sure every rules are supported, and for better privacy because the main 
 
 - Some blocking rules will not work, such as wildcard domain like `||*adnow.com`
 - Some hiding rules will not work, such as multiple procedure chaining with `:if`, `:if-not` and `:has`
+- Some new script injection will not available (e.g. `abort-current-inline-script.js`)
 
 **Note 2**: Start from version 55.0 after step out of archive repo, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer and then get notifications about data reporting.
 
