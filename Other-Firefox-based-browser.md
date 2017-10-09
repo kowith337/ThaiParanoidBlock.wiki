@@ -15,7 +15,7 @@ To make sure every rules are supported, and for better privacy because the main 
 **Note**: Pale Moon for Android isn't based from Firefox version 27 or newer, the maximum version of uBO that can possibly to install is 1.11.4, consider to use two browsers above if you want to use newer version because...
 
 - Some blocking rules will not work, such as wildcard domain like `||*adnow.com`
-- Some hiding rules will not work, such as multiple procedure chaining with `:if`, `:if-not` and `:has`
+- Some hiding rules will not work, such as multiple procedure chaining with `:if`, `:if-not`, `:has` and `:has-text`
 - Some new script injection will not available (e.g. `abort-current-inline-script.js`)
 
 **Note 2**: Start from version 55.0 after step out of archive repo, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer and then get notifications about data reporting.
