@@ -25,7 +25,7 @@ Start from version 55.0 after step out of archive repo, Fennec F-Droid was re-ad
 #### Note 3:
 Why Waterfox get recommended by me?
 
-Because this fork of Firefox is have the great out-of-box experience that already cut away telemetry and crash report features, also none of **common top sites** that included in official release and many forks, this feel like you are start browsing from scratch...
+Because this fork of Firefox is have the great out-of-box experience that already cut away telemetry and crash report features, also none of **common top sites** that included in official release and many forks, this feel like you are start using this from scratch...
 
 ### Not recommended
 - Tor Browser **OR** OrFox (Suggest to not install any extensions into this browser for more anonymity and privacy)
