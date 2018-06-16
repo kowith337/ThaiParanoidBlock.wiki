@@ -10,7 +10,7 @@ To make sure every rules are supported, and for better privacy because the main 
 - ~~[Fennec F-droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid/)~~ _(See **Note 2**)_
 - [GNU IceCatMobile](https://directory.fsf.org/wiki/IceCatMobile)
 - ~~[Pale Moon for Android](http://www.palemoon.org/palemoon-android.shtml)~~ _(Dropped support because it's very outdated)_
-- [Waterfox](https://www.waterfoxproject.org/downloads) _(New + Recommended)_
+- [~~Waterfox~~](https://www.waterfoxproject.org/downloads)
 
 #### Note:
 Pale Moon for Android isn't based from Firefox version 27 or newer, the maximum version of uBO that can possibly to install is 1.11.4, consider to use two browsers above if you want to use newer version because...
@@ -22,10 +22,8 @@ Pale Moon for Android isn't based from Firefox version 27 or newer, the maximum 
 #### Note 2:
 Start from version 55.0 after step out of archive repo, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer and then get notifications about data reporting.
 
-#### Note 3:
-Why Waterfox get recommended by me?
-
-Because this fork of Firefox is still support XUL addons and have the great out-of-box experience that already cut away telemetry and crash report features, also none of **common top sites** that included in official release and many forks, this feel like you are start using this from scratch...
+#### Note 3: **FIX**
+For Waterfox, I've recently checked from [Exodus](https://reports.exodus-privacy.eu.org/reports/7840/) and found it use **Google Firebase Analytics** to collect user data, you need to avoid it if you are not tolerated to any trackings.
 
 ### Not recommended
 - Tor Browser **OR** OrFox (Suggest to not install any extensions into this browser for more anonymity and privacy)
