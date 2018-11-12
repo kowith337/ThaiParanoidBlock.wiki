@@ -20,7 +20,7 @@ Pale Moon for Android isn't based from Firefox version 27 or newer, the maximum 
 - Some new script injection will not available (e.g. `abort-current-inline-script.js`)
 
 #### Note 2:
-Start from version 55.0 after step out of archive repo, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer that you get notifications about data reporting.
+Start from version 55.0 after step out of archive repo, Fennec F-Droid was re-add the telemetry and health report feature, you can noticed after installed the version above or newer that you get notifications about data reporting, also it's set to sent data by default.
 
 #### Note 3: 
 ~~For Waterfox v56.1, I've recently checked from [Exodus](https://reports.exodus-privacy.eu.org/reports/7840/) and found it use **Google Firebase Analytics** to collect user data, you need to avoid it if you are not tolerated to any tracking or wait until they release the F-Droid favor that they might remove this before get published on F-Droid.~~
