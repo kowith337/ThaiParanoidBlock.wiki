@@ -7,6 +7,7 @@ To make sure every rules are supported, and for better privacy because the main 
 - [WaterFox](https://www.waterfoxproject.org/)
 
 ### For Mobile (Sorry, Android only.)
+- [Abrowser](https://github.com/proninyaroslav/abrowser-android/releases)
 - ~~[Fennec F-droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid/)~~ _(See **Note 2**)_
 - [GNU IceCatMobile](https://directory.fsf.org/wiki/IceCatMobile)
 - ~~[Pale Moon for Android](http://www.palemoon.org/palemoon-android.shtml)~~ _(Dropped support because it's very outdated)_
